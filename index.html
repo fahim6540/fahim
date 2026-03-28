@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fahim Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="bg-[#B2BEB5] p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold">My Website</h1>
+      <ul class="flex space-x-6">
+        <li><a href="./index.html" class="hover:underline">Home</a></li>
+        <li><a href="./about.html" class="hover:underline">About</a></li>
+        <li><a href="./services.html" class="hover:underline">Services</a></li>
+        <li><a href="./contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-grow container mx-auto p-6">
+    <div class="flex">
+      <!-- Text Content -->
+      <div class="w-2/3 pr-6">
+        <h2 class="text-3xl font-semibold mb-4">Welcome to My Page</h2>
+        <p class="mb-4 text-gray-700">
+          This is the homepage of my personal website. Here you will find information about me, my projects, and my services. 
+          I love building creative web designs and experimenting with new technologies.
+        </p>
+        <p class="mb-4 text-gray-700">
+          Explore the About section to know more about my journey, or visit Services to see what I can offer. 
+          Don’t forget to check the Contact page if you want to reach out!
+        </p>
+      </div>
+
+      <!-- Image on Right Corner -->
+      <div class="w-1/3 flex justify-end">
+        <img src="/img/fahim.jpg" alt="Tech Image" class="w-64 h-auto rounded shadow-md">
+      </div>
+    </div>
+
+    <!-- Extra Content with Images -->
+    <div class="grid grid-cols-3 gap-6 mt-8">
+      <div class="bg-gray-100 p-4 rounded shadow">
+        <img src="https://source.unsplash.com/400x250/?coding" alt="Coding" class="rounded mb-2">
+        <h3 class="text-lg font-semibold">Coding Passion</h3>
+        <p class="text-gray-600">I enjoy writing clean and efficient code to solve real-world problems.</p>
+      </div>
+      <div class="bg-gray-100 p-4 rounded shadow">
+        <img src="https://source.unsplash.com/400x250/?design" alt="Design" class="rounded mb-2">
+        <h3 class="text-lg font-semibold">Creative Design</h3>
+        <p class="text-gray-600">Designing user-friendly interfaces that look modern and professional.</p>
+      </div>
+      <div class="bg-gray-100 p-4 rounded shadow">
+        <img src="https://source.unsplash.com/400x250/?teamwork" alt="Teamwork" class="rounded mb-2">
+        <h3 class="text-lg font-semibold">Collaboration</h3>
+        <p class="text-gray-600">Working with diverse teams to bring innovative ideas to life.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#36454F] text-white p-4 text-center">
+    <p>© 2026 Fahim. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
